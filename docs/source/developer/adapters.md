@@ -152,7 +152,7 @@ number of {term}`version entry` items in the data file at that commit.
 | `jsse` | <https://github.com/openjdk/jdk>, and <https://github.com/openjdk/jdk8u> for 8 | `8`, `11` ... `27` | `8`, then `11` | 18 |
 | `libressl` | <https://github.com/libressl/openbsd> | `2.0` ... `4.4` | none | 25 |
 | `mbedtls` | <https://github.com/Mbed-TLS/mbedtls> | `2.16` ... `4.2` | `2.16` | 23 |
-| `nss` | <https://github.com/nss-dev/nss> | `3.20` ... `3.133` | `3.20` | 114 |
+| `nss` | <https://github.com/mozilla/nss> | `3.20` ... `3.133` | `3.20` | 114 |
 | `openssl` | <https://github.com/openssl/openssl> | `1.0.2`, `1.1.0`, `1.1.1`, `3.0` ... `4.1` | `1.0.2` | 12 |
 | `s2n` | <https://github.com/aws/s2n-tls> | `1.0` ... `1.7` | `1.0` | 8 |
 | `schannel` | hand-curated from Microsoft Learn | Windows release names | none | 18 |

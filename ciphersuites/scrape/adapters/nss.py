@@ -49,7 +49,7 @@ class Nss(Adapter):
     """Latest release of every NSS 3.x line from 3.20 onwards."""
 
     name = "nss"
-    repo = "https://github.com/nss-dev/nss"
+    repo = "https://github.com/mozilla/nss"
     min_line = "3.20"
 
     def tag_version(self, tag: str) -> Optional[TagVersion]:
