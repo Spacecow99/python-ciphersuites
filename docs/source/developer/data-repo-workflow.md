@@ -10,9 +10,8 @@ The workflow file is
 `.github/workflows/scrape_format_ciphersuites.yaml` in the data
 repository <https://github.com/Spacecow99/ciphersuites>. This page
 describes the file as it is at data commit
-`1a2346e317f6336750773e2827355cb55387ab5a` (short form `1a2346e`). That
-is the commit that this package's data {term}`submodule` pins. The
-workflow file is the same as at `a75b39c`. You can
+`5570b4b81eb0f52a4af6a6706a2b0c57d5d600d6` (short form `5570b4b`). That
+is the commit that this package's data {term}`submodule` pins. You can
 read the file in a clone at
 `ciphersuites/_ciphersuites/.github/workflows/scrape_format_ciphersuites.yaml`.
 
@@ -99,10 +98,10 @@ Permissions: `contents: read`. Steps:
    that starts with `scrape-cache-<os>-` can be restored. So each run
    starts from the newest cache and saves a new one.
 4. **Install the package**:
-   `python -m pip install "python-ciphersuites @ git+https://github.com/Spacecow99/python-ciphersuites@05ae7183cda1c3896040d26e75a61b8e8322f317"`.
-   The text after `@` is the full SHA of the commit that the tag
-   `v0.1.0` marks. A SHA cannot move; a tag can. See
-   [Releasing](releasing.md).
+   `python -m pip install "python-ciphersuites @ git+https://github.com/Spacecow99/python-ciphersuites@c33ea0c345050ed396c400a73c0e41aa0fab8ff3"`.
+   The text after `@` is the full SHA of a merge commit on this
+   package's `dev` branch (the NSS adapter fix of #37). A SHA cannot
+   move; a tag can. See [Releasing](releasing.md).
 5. **Scrape and validate.**
    - It runs `ciphersuites-scrape --out . --report validation-report.json`.
    - It adds one `--accept` per pair and `--reason` when `accept` is set.
