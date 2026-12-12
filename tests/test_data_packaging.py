@@ -21,7 +21,7 @@ def test_data_dir_is_gitlink():
         check=True,
         cwd=REPO_ROOT,
     ).stdout
-    assert out.startswith("160000 5570b4b81eb0f52a4af6a6706a2b0c57d5d600d6")
+    assert out.startswith("160000 e3b967adbd296d4b445a5808d7146f9dd83acabe")
 
 
 def test_missing_data_raises_clear_error(tmp_path):

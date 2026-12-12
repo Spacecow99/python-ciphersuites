@@ -26,8 +26,8 @@ This guide documents the files at data commit
 `c24a21eb2cf4253bcdaf15b09d5d13da6fe21773` (short form `c24a21e`). That
 is the commit that the Python package `python-ciphersuites` 0.1.0 pinned
 as its {term}`submodule` at the release. The package now pins the later
-data commit `5570b4b81eb0f52a4af6a6706a2b0c57d5d600d6` (short form
-`5570b4b`), the merge commit on the `main` branch of the data
+data commit `e3b967adbd296d4b445a5808d7146f9dd83acabe` (short form
+`e3b967a`), the merge commit on the `main` branch of the data
 repository. That commit holds newer scrape results than `c24a21e`,
 converts `technologies.yaml` and `vulnerabilities.yaml` to schema
 version 2, and reviews every technology record. The pages of this guide
@@ -38,7 +38,7 @@ older format.
 To get the files at the documented commit:
 
 1. Clone the data repository.
-2. Check out commit `c24a21e` or `5570b4b`.
+2. Check out commit `c24a21e` or `e3b967a`.
 
 All examples in this guide read the files from the directory
 `ciphersuites/_ciphersuites`, which is where the Python package's source
