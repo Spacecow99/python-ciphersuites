@@ -10,7 +10,7 @@ The workflow file is
 `.github/workflows/scrape_format_ciphersuites.yaml` in the data
 repository <https://github.com/Spacecow99/ciphersuites>. This page
 describes the file as it is at data commit
-`5570b4b81eb0f52a4af6a6706a2b0c57d5d600d6` (short form `5570b4b`). That
+`e3b967adbd296d4b445a5808d7146f9dd83acabe` (short form `e3b967a`). That
 is the commit that this package's data {term}`submodule` pins. You can
 read the file in a clone at
 `ciphersuites/_ciphersuites/.github/workflows/scrape_format_ciphersuites.yaml`.

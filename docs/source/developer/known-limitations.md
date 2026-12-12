@@ -154,8 +154,9 @@ checks the edit like scraped data.
   gap, and the warnings never fail a scrape. The vulnerability content
   was refreshed in feature 2
   ([issue 30](https://github.com/Spacecow99/python-ciphersuites/issues/30)).
-  At data commit `5570b4b`, every record has the `reviewed` date
-  `2026-12-10` and the gap checks report nothing. See
+  At data commit `e3b967a`, every record has a `reviewed` date
+  (`2026-12-10`, or `2026-12-12` for the IDEA and Triple-DES records
+  updated in issue 45) and the gap checks report nothing. See
   [Technologies and vulnerabilities](../data/technologies-and-vulnerabilities.md).
   Until the data is regenerated for #12, a few removed technology
   records (`SHA`, `SHA DSS`, `SHA RSA` and `SHA256` as authentication,

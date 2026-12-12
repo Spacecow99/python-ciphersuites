@@ -21,7 +21,7 @@ Do not confuse these two:
   data makes a new commit in the {term}`data repository`.
 
 The Python package `python-ciphersuites` on `main` pins one data commit,
-`5570b4b`, through its {term}`gitlink`. If you read the files directly,
+`e3b967a`, through its {term}`gitlink`. If you read the files directly,
 choose a data commit yourself and record its SHA. A commit SHA always
 gives the same files.
 

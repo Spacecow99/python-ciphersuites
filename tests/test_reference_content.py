@@ -110,3 +110,16 @@ def test_national_algorithm_entries_are_severity_2(reference):
     ]
     assert national
     assert [v.name for v in national if v.severity != 2] == []
+
+
+def test_idea_records_link_the_idea_entry(reference):
+    names = {v.name: v for v in reference.vulnerabilities}
+    entry = names["International Data Encryption Algorithm"]
+    assert entry.severity == 1
+    idea = [
+        t
+        for t in reference.technologies
+        if t.category == "encryption" and t.value.startswith("IDEA")
+    ]
+    assert {t.value for t in idea} == {"IDEA 128 CBC", "IDEA CBC"}
+    assert all(entry.name in t.vulnerabilities for t in idea)
