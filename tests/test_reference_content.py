@@ -15,7 +15,7 @@ from ciphersuites.scrape.technologies import (
     ReferenceFiles,
     load_reference_files,
 )
-from ciphersuites.scrape.validate import USED_CATEGORIES
+from ciphersuites.scrape.validate import USED_CATEGORIES, check_technologies
 
 DATA_DIR = (
     Path(__file__).resolve().parent.parent / "ciphersuites" / ("_ciphersuites")
@@ -80,3 +80,33 @@ def test_no_duplicate_or_unused_technologies(reference, parsed_pairs):
 
 def test_severities_are_on_the_existing_scale(reference):
     assert all(v.severity in SEVERITIES for v in reference.vulnerabilities)
+
+
+def test_every_record_is_reviewed(reference):
+    unreviewed = [
+        (t.category, t.value) for t in reference.technologies if not t.reviewed
+    ]
+    assert not unreviewed
+
+
+def test_pinned_data_has_no_reference_gaps(reference):
+    text = (DATA_DIR / "ciphersuites.yaml").read_text(encoding="utf-8")
+    findings = check_technologies(yaml.safe_load(text), reference)
+    assert findings == []
+
+
+def test_every_vulnerability_is_cited(reference):
+    cited = {name for t in reference.technologies for name in t.vulnerabilities}
+    uncited = sorted(
+        v.name for v in reference.vulnerabilities if v.name not in cited
+    )
+    assert not uncited
+
+
+def test_national_algorithm_entries_are_severity_2(reference):
+    prefixes = ("GOST", "ShangMi", "BelT", "BASH")
+    national = [
+        v for v in reference.vulnerabilities if v.name.startswith(prefixes)
+    ]
+    assert national
+    assert [v.name for v in national if v.severity != 2] == []

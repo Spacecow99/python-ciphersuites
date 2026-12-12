@@ -128,7 +128,7 @@ catalogue, so handle a miss:
 ...     return suite["name"] if suite else "(not in the catalogue)"
 >>> display_name(["0x00", "0x2F"])
 'TLS_RSA_WITH_AES_128_CBC_SHA'
->>> display_name(["0x00", "0x1C"])
+>>> display_name(["0x00", "0x4D"])
 '(not in the catalogue)'
 ```
 

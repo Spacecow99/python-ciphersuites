@@ -152,10 +152,10 @@ checks the edit like scraped data.
 - A person maintains `technologies.yaml` and `vulnerabilities.yaml` by
   hand. The scraper reads them and warns about gaps, but it cannot fix a
   gap, and the warnings never fail a scrape. The vulnerability content
-  is the one that existed before the conversion to schema version 2.
-  Feature 2 ([issue 30](https://github.com/Spacecow99/python-ciphersuites/issues/30))
-  refreshes it. The records have no `reviewed` date yet, so every scrape
-  reports `TECHNOLOGY_UNREVIEWED`. See
+  was refreshed in feature 2
+  ([issue 30](https://github.com/Spacecow99/python-ciphersuites/issues/30)).
+  At data commit `5570b4b`, every record has the `reviewed` date
+  `2026-12-10` and the gap checks report nothing. See
   [Technologies and vulnerabilities](../data/technologies-and-vulnerabilities.md).
   Until the data is regenerated for #12, a few removed technology
   records (`SHA`, `SHA DSS`, `SHA RSA` and `SHA256` as authentication,
